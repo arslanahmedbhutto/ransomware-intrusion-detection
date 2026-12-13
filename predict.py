@@ -10,8 +10,6 @@ from pathlib import Path
 import joblib
 import pandas as pd
 
-import utils.transport
-import utils.session
 MODEL_PATH = Path(__file__).parent / "model" / "intrusion_model.joblib"
 LABELS = {"A": "Anomaly", "S": "Signature", "SS": "Synthetic signature"}
 RENAME = {"Protcol": "Protocol", "SeddAddress": "SeedAddress"}  # original UGRansome column spellings
